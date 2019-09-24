@@ -3,6 +3,9 @@ This Module for contains the route for uploading a file and resturning the same
 file data back in the response once stored.
 """
 
+import utils.http_session
+import utils.transport
+import utils.session
 import os
 from flask import (Flask, render_template, request)
 from werkzeug.utils import secure_filename
